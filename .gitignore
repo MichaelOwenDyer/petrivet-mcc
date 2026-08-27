@@ -1,0 +1,6 @@
+target
+SubmissionKit
+mcc-orchestrator/artifacts
+mcc-orchestrator/cache
+mcc-tests/oracle/models/*
+mcc-tests/oracle/oracle.tar.gz

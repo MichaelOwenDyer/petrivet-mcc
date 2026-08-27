@@ -1,5 +1,5 @@
 [workspace]
-members = ["petrivet-mcc", "mcc-orchestrator", ]
+members = ["petrivet-mcc", "mcc-orchestrator", "mcc-tests"]
 default-members = ["petrivet-mcc", "mcc-orchestrator"]
 resolver = "2"
 
